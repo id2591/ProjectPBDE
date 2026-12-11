@@ -1,0 +1,5 @@
+- Try stratified cross-validation (StratifiedKFold)
+- ROC/AUC to optimise parameters.
+- Selecting one (and only one) model for the final report.
+- Clean exploratory to deliver.
+- Make some fancy plots for the exploratory part (especially with three or more variables at a time, and taking into account those with the most correlation to species or habitat).
